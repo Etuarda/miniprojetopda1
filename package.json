@@ -1,0 +1,7 @@
+{
+    "name": "gerenciador-cli",
+    "version": "1.0.0",
+    "description": "Sistema de gerenciamento de estudantes no CLI.",
+    "main": "app.js",
+    "type": "module"
+}
